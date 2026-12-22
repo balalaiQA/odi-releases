@@ -4,16 +4,16 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <channel>
         <title>Odi</title>
         <item>
-            <title>0.1.29</title>
-            <pubDate>Wed, 16 Dec 2026 21:56:51 +0300</pubDate>
-            <sparkle:version>8079.47</sparkle:version>
-            <sparkle:shortVersionString>0.1.29</sparkle:shortVersionString>
+            <title>0.1.30</title>
+            <pubDate>Tue, 22 Dec 2026 15:19:14 +0300</pubDate>
+            <sparkle:version>8079.48</sparkle:version>
+            <sparkle:shortVersionString>0.1.30</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <enclosure url="https://github.com/balalaiQA/odi-releases/releases/download/v0.1.29/Odi-0.1.29-8079.47-macOS-arm64.dmg" length="381200155" type="application/octet-stream" sparkle:edSignature="B+qJ2DjDQOXaxBeq/rDTw98rT1QodKlSe+7RFThurEemBNKQkl851Qo+PkIdDp71xp6dHDU8QCzgMCSQZ0GoDA=="></enclosure>
+            <enclosure url="https://github.com/balalaiQA/odi-releases/releases/download/v0.1.30/Odi-0.1.30-8079.48-macOS-arm64.dmg" length="381541757" type="application/octet-stream" sparkle:edSignature="bGyhJAY71ujHDXPNgSK6auoamEd+wCtkbjdYAw6F/vxznSN5u7i7caf19nAVOhbkfYufZSKpvxdYE5BKIhSHDg=="></enclosure>
         </item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: ILNAt53ofClq5xPKzYqngJOpUQe5nsvHepmxXLTR3Vrb84ud6Wn/IPIjbKmNLIh9CfnpPiF1V2ntGPqAe+lrBg==
+edSignature: k97HEesLjV9O9/o9rjuhnq34XbIEzK/aaZ2SXET0zVI77uPNzxjo+kgN8tMyxh7s7LHsNR07tpRG+yuXWZfLCQ==
 length: 1147
 -->
