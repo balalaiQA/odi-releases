@@ -1,22 +1,40 @@
-<?xml version="1.0" standalone="yes"?><!-- sparkle-sign-warning:
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
 IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
 --><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
     <channel>
         <title>Odi</title>
         <item>
-            <title>0.1.31</title>
-            <pubDate>Tue, 22 Dec 2026 21:05:36 +0300</pubDate>
-            <sparkle:version>8079.49</sparkle:version>
-            <sparkle:shortVersionString>0.1.31</sparkle:shortVersionString>
+            <title>0.1.32</title>
+            <pubDate>Thu, 24 Dec 2026 13:25:13 +0300</pubDate>
+            <sparkle:version>8079.50</sparkle:version>
+            <sparkle:shortVersionString>0.1.32</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>13.0</sparkle:minimumSystemVersion>
             <sparkle:hardwareRequirements>arm64</sparkle:hardwareRequirements>
-            <description sparkle:format="plain-text"><![CDATA[Окно обновления в цветах текущего пространства
-Фоновая загрузка и установка в удобное время
-Автоматическая проверка каждые 12 часов]]></description>
-            <enclosure url="https://github.com/balalaiQA/odi-releases/releases/download/v0.1.31/Odi-0.1.31-8079.49-macOS-arm64.dmg" length="381563748" type="application/octet-stream" sparkle:edSignature="o6lQbwHiQ37J5tMnBpN40KpSC41YvszV+j7u2QfeKACilgEdLcrYnhiWVUL/RSuLCSzZJim2AfgE0zX1s06GAg=="></enclosure>
-        </item>
+            <description sparkle:format="plain-text" xml:lang="en">Shift-click a link to preview it over the current page. Press Esc to close the preview.
+To dictate a search, open the command bar and press Control + Shift + M. Press it again to stop.
+Hold Control and press Tab to choose a recent tab. Release Control to switch.
+Links from other apps can open in a compact Odi window. Press ⌘↩ to move the page into a tab.
+Fixed two crashes involving text wrapping in Telegram Web and animated Liquid Glass panels.
+Update notes are now available in English and Russian.</description>
+            <enclosure url="https://github.com/balalaiQA/odi-releases/releases/download/v0.1.32/Odi-0.1.32-8079.50-macOS-arm64.dmg" length="381625870" type="application/octet-stream" sparkle:edSignature="DSWhT1sWbY6TNzBc9QL6F+R9Uti4jZkIkKHzx0b9w0s8GzXRI9x69/nTCeKSSD2N/bLasX7lYyv1wdttQizRBQ=="></enclosure>
+        <description xml:lang="ru" sparkle:format="plain-text">Удерживай Shift и нажми на ссылку, чтобы посмотреть её поверх текущей страницы. Нажми Esc, чтобы закрыть просмотр.
+Чтобы надиктовать запрос, открой командную строку и нажми Control + Shift + M. Повторное нажатие остановит диктовку.
+Удерживай Control и нажимай Tab, чтобы выбрать недавнюю вкладку. Отпусти Control, чтобы перейти к ней.
+Ссылки из других приложений можно открывать в компактном окне Odi. Нажми ⌘↩, чтобы перенести страницу во вкладку.
+Исправлены два сбоя при переносе текста в Telegram Web и при анимации панелей Liquid Glass.
+Описания обновлений теперь доступны на русском и английском языках.</description><odiNotes-en>Shift-click a link to preview it over the current page. Press Esc to close the preview.
+To dictate a search, open the command bar and press Control + Shift + M. Press it again to stop.
+Hold Control and press Tab to choose a recent tab. Release Control to switch.
+Links from other apps can open in a compact Odi window. Press ⌘↩ to move the page into a tab.
+Fixed two crashes involving text wrapping in Telegram Web and animated Liquid Glass panels.
+Update notes are now available in English and Russian.</odiNotes-en><odiNotes-ru>Удерживай Shift и нажми на ссылку, чтобы посмотреть её поверх текущей страницы. Нажми Esc, чтобы закрыть просмотр.
+Чтобы надиктовать запрос, открой командную строку и нажми Control + Shift + M. Повторное нажатие остановит диктовку.
+Удерживай Control и нажимай Tab, чтобы выбрать недавнюю вкладку. Отпусти Control, чтобы перейти к ней.
+Ссылки из других приложений можно открывать в компактном окне Odi. Нажми ⌘↩, чтобы перенести страницу во вкладку.
+Исправлены два сбоя при переносе текста в Telegram Web и при анимации панелей Liquid Glass.
+Описания обновлений теперь доступны на русском и английском языках.</odiNotes-ru></item>
     </channel>
 </rss><!-- sparkle-signatures:
-edSignature: q//A7zFADndRGm8mJQOMpEdqTxOOiPUxiZVAgJz60C9ZKgm8GToaj5RGQkVmCcgdKpuSPVwvaOsXL/XeGXlHCg==
-length: 1470
+edSignature: Z3lO4tGmf/GmIEsOjL+vhu6GwdiPrm5/MfTJAe/b2M0NgCTaS4z60Ofl4KV8wmMkVVYOOWDe8g7+H9bxRoiuCg==
+length: 4479
 -->
